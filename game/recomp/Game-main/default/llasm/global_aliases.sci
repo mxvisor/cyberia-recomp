@@ -1,1 +1,3 @@
 loc_40278,cyb_crosshair_inverted
+loc_40EB4,cyb_password_keys
+loc_42604,cyb_password

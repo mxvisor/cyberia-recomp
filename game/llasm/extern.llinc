@@ -1,0 +1,7 @@
+; The extern.llinc of Cyberia: the DOS runtime's (SR-SDK/runtime/dos/llasm/extern.llinc),
+; and the character of a key of the password (CYB-password.c), which
+; instruction_replacements.sci calls at loc_2AC7B.
+; called by every ACTION_* macro (macros.llinc): Game_dostimer.c
+funcv SR_CheckTimer
+func cyb_password_char scan
+include dos.llinc
